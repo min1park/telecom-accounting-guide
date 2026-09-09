@@ -171,6 +171,7 @@ window.registerData([
     },
     {
         "id": "QNA-2014-010",
+"images": ["src_guide2020_p134_a6272c.jpeg"],
         "category": "질의 회신",
         "year": "2014",
         "title": "백본접속서비스의 역무분류",
@@ -321,6 +322,7 @@ window.registerData([
     },
     {
         "id": "QNA-2014-018",
+"source_pdf": "[기타]영업보고서_작성지원_용역_회계법인혜안.pdf 수록 — FY2014 질의회신 (원본 역추적 태깅 2026-08)",
         "category": "질의 회신",
         "year": "2014",
         "title": "브랜드사용료 회계처리",
@@ -375,6 +377,7 @@ window.registerData([
     },
     {
         "id": "QNA-2014-021",
+"source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 질의회신 (원본 역추적 태깅 2026-08)",
         "category": "질의 회신",
         "year": "2014",
         "title": "공통 유형자산처분손실 역무배부",

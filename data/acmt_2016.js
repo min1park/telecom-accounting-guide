@@ -1,6 +1,7 @@
 window.registerData([
     {
         "id": "ACMT-2016-001",
+"images": ["src_haeseol2026_p344_65fb0c.png", "src_haeseol2026_p345_e56db2.jpeg", "src_haeseol2026_p346_487d58.jpeg", "src_haeseol2026_p347_75ea98.jpeg"],
         "category": "회계전문위원회 회의 결과",
         "year": "2016",
         "title": "VoLTE 도입 이후 통화호에 따른 내부거래 산정 방안",

@@ -78,6 +78,7 @@ window.registerData([
     },
     {
         "id": "ACMT-2014-008",
+"images": ["src_haeseol2026_p334_42a8ec.png"],
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
         "title": "LTE 내부거래",

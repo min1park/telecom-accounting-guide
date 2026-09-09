@@ -237,6 +237,7 @@ window.registerData([
     },
     {
         "id": "ACMT-2022-08-2",
+"images": ["src_haeseol2026_p337_95ed8e.png"],
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
         "title": "구내통신서비스 수익의 범위(구역외 통화·인터넷전화 포함 여부)",

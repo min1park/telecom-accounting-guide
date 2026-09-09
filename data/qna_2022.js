@@ -278,6 +278,7 @@ window.registerData([
     },
     {
         "id": "QNA-2022-015",
+"images": ["src_haeseol2026_p285_1ae095.jpeg"],
         "category": "질의 회신",
         "year": "2022",
         "title": "콘텐츠비용",
@@ -318,6 +319,7 @@ window.registerData([
     },
     {
         "id": "QNA-2022-017",
+"images": ["src_haeseol2026_p191_c0e5a1.jpeg"],
         "category": "질의 회신",
         "year": "2022",
         "title": "자체 제작 콘텐츠",
@@ -356,6 +358,7 @@ window.registerData([
     },
     {
         "id": "QNA-2022-019",
+"images": ["src_haeseol2026_p193_00e406.jpeg"],
         "category": "질의 회신",
         "year": "2022",
         "title": "동영상 재생 앱의 역무 분류",

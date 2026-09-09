@@ -759,7 +759,8 @@
             "회계처리 일원화 방안": { key: "acc", years: [2022, 2021, 2020, 2019, 2018, 2017, 2016, 2014], icon: "&#128203;", color: "#f59e0b" },
             "영업보고서 작성 주의사항": { key: "guide", years: [2019], icon: "&#9888;", color: "#10b981" },
             "회계분리기준 고시(조문)": { key: "rule", years: [2025], icon: "&#9878;", color: "#64748b" },
-            "참고자료": { key: "ref", years: [null], icon: "&#128206;", color: "#06b6d4" }
+            "참고자료": { key: "ref", years: [null], icon: "&#128206;", color: "#06b6d4" },
+            "원본 그림·도해": { key: "fig", years: [null], icon: "&#128444;", color: "#ec4899" }
         };
 
         let fullTableData = [];
@@ -1037,6 +1038,11 @@
             const sourceHtml = sourceLabel
                 ? `<div class="source"><span class="src-label">출처:</span> ${sourceLabel}</div>`
                 : '';
+            // 원본 PDF에서 추출한 그림 (entry의 images 필드) — 클릭 시 원본 크기
+            const figs = Array.isArray(item.images) ? item.images : [];
+            const figsHtml = figs.length
+                ? `<div class="content">${figs.map(s => `<img class="acmt-figure" src="img/${s}" alt="원본 그림" loading="lazy">`).join('')}</div>`
+                : '';
 
             return `
                 <div class="detail-item">
@@ -1047,6 +1053,7 @@
                         ${item.source_category ? `<span>${item.source_category}</span>` : ''}
                     </div>
                     <div class="content">${contentHtml}</div>
+                    ${figsHtml}
                     ${tagsHtml}
                     ${sourceHtml}
                 </div>`;

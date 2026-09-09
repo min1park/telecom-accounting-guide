@@ -1,6 +1,7 @@
 window.registerData([
     {
         "id": "ACMT-2017-001",
+"images": ["src_haeseol2026_p519_1edc34.png"],
         "category": "회계전문위원회 회의 결과",
         "year": "2017",
         "title": "사물인터넷(IoT) 서비스 범위 및 회선수 산정 방안",
@@ -56,6 +57,7 @@ window.registerData([
     },
     {
         "id": "ACMT-2017-006",
+"images": ["src_haeseol2026_p212_a0dfb7.jpeg"],
         "category": "회계전문위원회 회의 결과",
         "year": "2017",
         "title": "타사 서비스 재판매 경우, 설비 등을 이용한 대가",

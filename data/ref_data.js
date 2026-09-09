@@ -1,6 +1,8 @@
 window.registerData([
     {
         "id": "REF-001",
+"images": ["src_guide2023_p255_441291.jpeg"],
+"source_pdf": "[가이드라인]2023.04_영업보고서_참고자료.pdf 수록 — 참고자료 (원본 역추적 태깅 2026-08)",
         "category": "참고자료",
         "year": null,
         "title": "참고자료 1: NMS/EMS",
@@ -15,6 +17,7 @@ window.registerData([
     },
     {
         "id": "REF-002",
+"source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — 참고자료 (원본 역추적 태깅 2026-08)",
         "category": "참고자료",
         "year": null,
         "title": "참고자료 2: 주파수할당대가 회계처리",
@@ -31,6 +34,7 @@ window.registerData([
     },
     {
         "id": "REF-003",
+"source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — 참고자료 (원본 역추적 태깅 2026-08)",
         "category": "참고자료",
         "year": null,
         "title": "참고자료 3: 배부기준(회선수)",
@@ -47,6 +51,8 @@ window.registerData([
     },
     {
         "id": "REF-004",
+"images": ["src_guide2023_p261_afee09.jpeg", "src_guide2023_p262_3e61ef.jpeg", "src_guide2023_p262_a220f8.jpeg", "src_guide2023_p263_4c6e0e.jpeg"],
+"source_pdf": "[가이드라인]2023.04_영업보고서_참고자료.pdf 수록 — 참고자료 (원본 역추적 태깅 2026-08)",
         "category": "참고자료",
         "year": null,
         "title": "참고자료 4: 전화부가서비스 내부거래 산정 방법",
@@ -62,6 +68,7 @@ window.registerData([
     },
     {
         "id": "REF-005",
+"source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 참고자료 (원본 역추적 태깅 2026-08)",
         "category": "참고자료",
         "year": "2014",
         "title": "참고자료 5: 2014회계연도 영업보고서 작성시 주의사항",
@@ -78,6 +85,7 @@ window.registerData([
     },
     {
         "id": "REF-006",
+"source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2015 참고자료 (원본 역추적 태깅 2026-08)",
         "category": "참고자료",
         "year": "2015",
         "title": "참고자료 6: 2015회계연도 영업보고서 작성시 주의사항",

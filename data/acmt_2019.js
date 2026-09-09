@@ -59,6 +59,7 @@ window.registerData([
     },
     {
         "id": "ACMT-2019-04",
+"images": ["src_guide2022_p176_dd2616.jpeg"],
         "category": "회계전문위원회 회의 결과",
         "year": "2019",
         "title": "시내전화 장치비수익(번호변경 수익)의 역무 분류",
