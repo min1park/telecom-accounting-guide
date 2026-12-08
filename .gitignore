@@ -11,3 +11,6 @@ __pycache__/
 CLAUDE.md
 실무규칙/
 검토일지/
+
+# 로컬 전용: 내부 작업규칙 사본 (CLAUDE.md와 동일 취지)
+AGENTS.md
