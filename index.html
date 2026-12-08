@@ -681,6 +681,41 @@
             white-space: nowrap;
         }
 
+        /* 관련 선례 연결 칩 */
+        .detail-item .ref-chips {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.75rem;
+        }
+
+        .detail-item .ref-chips .ref-chips-label {
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        .detail-item .ref-chip {
+            display: inline-block;
+            padding: 3px 10px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: var(--surface-alt);
+            color: var(--primary);
+            text-decoration: none;
+            transition: all 0.15s;
+            max-width: 340px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .detail-item .ref-chip:hover {
+            border-color: var(--primary-light);
+            background: var(--surface);
+        }
+
         /* Search highlight */
         .search-results .detail-item mark {
             background: var(--highlight);
@@ -1124,6 +1159,19 @@
             const tagsHtml = tags.length
                 ? `<div class="tags">${tags.map(t => `<span>${highlight(t, keyword)}</span>`).join('')}</div>`
                 : '';
+            // 관련 선례 칩 (refs: 검수를 거쳐 데이터에 주입된 연혁 연결) + 역링크(후속 선례)
+            const refs = Array.isArray(item.refs) ? item.refs : [];
+            const refsHtml = refs.length
+                ? `<div class="ref-chips"><span class="ref-chips-label">관련 선례:</span>${refs.map(r =>
+                    `<a href="#" class="ref-chip" title="${escapeHtmlQA(r.to)}" onclick="openRefEntry('${escapeHtmlQA(r.to)}');return false;">${escapeHtmlQA(r.label || r.to)}</a>`).join('')}</div>`
+                : '';
+            const followers = item.id
+                ? fullTableData.filter(x => x !== item && Array.isArray(x.refs) && x.refs.some(r => r.to === item.id))
+                : [];
+            const backHtml = followers.length
+                ? `<div class="ref-chips"><span class="ref-chips-label">이 선례를 인용한 후속 선례 ${followers.length}건:</span>${followers.map(b =>
+                    `<a href="#" class="ref-chip" title="${escapeHtmlQA(b.id)}" onclick="openRefEntry('${escapeHtmlQA(b.id)}');return false;">[${escapeHtmlQA(b.id)}] ${escapeHtmlQA(String(b.title || '').slice(0, 36))}</a>`).join('')}</div>`
+                : '';
             const sourceLabel = getSourceLabel(item);
             // source_page: 원본 PDF의 물리 쪽 번호(표지 포함). 본문 대조 상 신뢰도 매칭만 주입됨.
             const pageLabel = item.source_page
@@ -1149,8 +1197,19 @@
                     <div class="content">${contentHtml}</div>
                     ${figsHtml}
                     ${tagsHtml}
+                    ${refsHtml}
+                    ${backHtml}
                     ${sourceHtml}
                 </div>`;
+        }
+
+        // 관련 선례 칩 클릭: 해당 entry id로 검색해 바로 띄운다 (QA 참고링크와 같은 방식)
+        function openRefEntry(id) {
+            const box = document.getElementById('search-box');
+            box.value = id;
+            box.dispatchEvent(new Event('input'));
+            document.querySelector('.main-content')?.scrollTo?.(0, 0);
+            window.scrollTo(0, 0);
         }
 
         // 출처 PDF 라벨 — 백업 폴더의 실제 파일명 매핑

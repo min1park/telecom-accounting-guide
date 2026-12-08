@@ -11,6 +11,9 @@ __pycache__/
 indexer/source_knowledge.json
 indexer/source_knowledge_report.json
 
+# 연혁 연결 후보 (build_refs.py로 재생성, 검수표의 원천)
+indexer/refs_candidates.json
+
 # 로컬 전용 — 실무 규칙·검토일지·Claude 작업규칙 (공개 저장소 커밋 금지)
 CLAUDE.md
 실무규칙/
