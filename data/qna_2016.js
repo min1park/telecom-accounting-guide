@@ -82,6 +82,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2016 질의회신"
     },
     {
+        "refs": [{"to": "ACMT-2013-005", "label": "'13 자문단(전력비용의 기능)"}],
         "source_page": 65,
         "id": "QNA-2016-005",
         "category": "질의 회신",
@@ -124,6 +125,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2016 질의회신"
     },
     {
+        "refs": [{"to": "ACMT-2012-003", "label": "'12 자문단(테스트 설비 분류)"}, {"to": "QNA-2015-010", "label": "'15 질의회신(5G 시험장비의 서비스 분류)"}],
         "source_page": 66,
         "id": "QNA-2016-007",
         "category": "질의 회신",

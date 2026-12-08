@@ -9,6 +9,8 @@
 
 Usage:
     python indexer/inject_refs.py [검수표경로] [--dry-run]
+    python indexer/inject_refs.py --sure-only [--dry-run]
+      (검수표 없이 refs_candidates.json에서 '제목 포함' 매칭만 반영)
 """
 import json
 import os
@@ -54,8 +56,9 @@ def entry_spans(inner):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if a != "--dry-run"]
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry_run = "--dry-run" in sys.argv
+    sure_only = "--sure-only" in sys.argv
     xlsx_path = args[0] if args else DEFAULT_XLSX
 
     files = load_data_arrays()
@@ -68,9 +71,27 @@ def main():
             if e.get("id"):
                 title_by_id.setdefault(e["id"], str(e.get("title") or ""))
 
-    wb = load_workbook(xlsx_path, data_only=True)
     targets = {}  # (src_file, src_idx) -> [ {to, label}, ... ]
     bad_ids = []
+
+    if sure_only:
+        cand_path = os.path.join(ROOT, "indexer", "refs_candidates.json")
+        rows = json.load(open(cand_path, encoding="utf-8"))["rows"]
+        for r in rows:
+            if not r.get("to") or not str(r.get("method", "")).startswith("제목"):
+                continue
+            if r["to"] not in title_by_id:
+                bad_ids.append((r.get("src_id"), r["to"]))
+                continue
+            if r["to"] == r.get("src_id"):
+                continue
+            lst = targets.setdefault((r["src_file"], int(r["src_idx"])), [])
+            if all(x["to"] != r["to"] for x in lst):
+                lst.append({"to": r["to"], "label": r["label"]})
+        inject(files, targets, bad_ids, dry_run)
+        return
+
+    wb = load_workbook(xlsx_path, data_only=True)
     for ws in wb.worksheets:
         head = [c.value for c in ws[1]]
         if "승인(O/X)" not in head:
@@ -101,6 +122,10 @@ def main():
             if all(r["to"] != to for r in lst):
                 lst.append(ref)
 
+    inject(files, targets, bad_ids, dry_run)
+
+
+def inject(files, targets, bad_ids, dry_run):
     if bad_ids:
         print("!! 존재하지 않는 대상 ID %d건 (반영 제외):" % len(bad_ids))
         for s, t in bad_ids[:10]:

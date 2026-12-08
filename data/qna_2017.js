@@ -63,6 +63,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "refs": [{"to": "ACMT-2012-002", "label": "'12 자문단(초고속모뎀 및 공유기 등의 형태분류)"}],
         "source_page": 126,
         "id": "QNA-2017-004",
         "category": "질의 회신",
@@ -84,6 +85,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "refs": [{"to": "ACMT-2013-009", "label": "'13 자문단(대량문자서비스 역무분류 및 전송료대가 기능분류)"}],
         "source_page": 279,
         "id": "QNA-2017-005",
         "category": "질의 회신",
@@ -124,6 +126,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "refs": [{"to": "ACC-2016-001", "label": "'16 일원화(국제전화 트래픽 허빙의 수익 및 비용 형태 분류)"}],
         "source_page": 77,
         "source_page_end": 78,
         "id": "QNA-2017-007",
@@ -266,6 +269,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "refs": [{"to": "ACMT-2013-009", "label": "'13 자문단(대량문자서비스 역무분류 및 전송료대가 기능분류)"}],
         "source_page": 81,
         "id": "QNA-2017-014",
         "category": "질의 회신",

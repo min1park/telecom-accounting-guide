@@ -463,6 +463,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 검증결과 지적사항"
     },
     {
+        "refs": [{"to": "QNA-2016-012", "label": "'16 질의회신(Inbound 국제로밍수익의 서비스 분류 기준)"}, {"to": "QNA-2017-001", "label": "'17 질의회신(Inbound 국제로밍수익의 서비스 분류 기준)"}, {"to": "QNA-2021-019", "label": "'21 질의회신(Inbound 국제로밍수익)"}],
         "source_page": 286,
         "id": "GOSI-2022-032",
         "category": "영업보고서 검증결과 지적사항",

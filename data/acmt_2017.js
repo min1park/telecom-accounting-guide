@@ -13,6 +13,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 회계전문위원회 회의 결과"
     },
     {
+        "refs": [{"to": "ACMT-2015-010", "label": "'15 전문위(해당 위반사항별 추가적 감경사유 해석)"}],
         "source_page": 153,
         "source_page_end": 154,
         "id": "ACMT-2017-002",

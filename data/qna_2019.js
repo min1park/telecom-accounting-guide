@@ -60,6 +60,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "refs": [{"to": "QNA-2018-003", "label": "'18 질의회신(캐릭터 상품 판매의 분류)"}],
         "source_page": 62,
         "id": "QNA-2019-004",
         "category": "질의 회신",
@@ -121,6 +122,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "refs": [{"to": "ACMT-2017-001", "label": "'17 전문위(사물인터넷(IoT) 서비스 범위 및 회선수 산정 방안)"}],
         "source_page": 64,
         "source_page_end": 65,
         "id": "QNA-2019-007",
@@ -164,6 +166,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "refs": [{"to": "QNA-2016-014", "label": "'16 질의회신(유선 기기변경 수수료)"}],
         "source_page": 66,
         "id": "QNA-2019-009",
         "category": "질의 회신",

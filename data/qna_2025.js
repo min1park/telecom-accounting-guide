@@ -99,6 +99,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "refs": [{"to": "QNA-2021-014", "label": "'21 질의회신(임대면적 회계처리)"}],
         "id": "QNA-2025-010",
 "source_pdf": "[질의회신]2025회계연도 전기통신사업 회계제도 질의·답변서(2차)_배포용.pdf 수록 — FY2025 질의회신",
         "category": "질의 회신",
@@ -121,6 +122,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "refs": [{"to": "QNA-2021-012", "label": "'21 질의회신(IDC 사업)"}],
         "id": "QNA-2025-012",
 "source_pdf": "[질의회신]2025회계연도 전기통신사업 회계제도 질의 답변서_사업자A.pdf 수록 — FY2025 질의회신",
         "category": "질의 회신",
@@ -176,6 +178,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "refs": [{"to": "ACMT-2015-002", "label": "'15 전문위(전화부가서비스 내부거래 산정 방법 (M to L))"}, {"to": "ACMT-2015-007", "label": "'15 전문위(내부거래손익 인식)"}],
         "id": "QNA-2025-017",
 "source_pdf": "[질의회신]2025회계연도 전기통신사업 회계제도 질의 답변서_사업자C.pdf 수록 — FY2025 질의회신",
         "category": "질의 회신",

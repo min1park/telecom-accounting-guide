@@ -20,6 +20,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "QNA-2019-006", "label": "'19 질의회신(자율주행기술 역무분류)"}],
         "source_page": 194,
         "id": "QNA-2022-002",
         "category": "질의 회신",
@@ -80,6 +81,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 질의회신"
     },
     {
+        "refs": [{"to": "QNA-2017-016", "label": "'17 질의회신(단말설비에서 발생하는 수익의 형태 및 역무 분류)"}],
         "source_page": 56,
         "source_page_end": 57,
         "id": "QNA-2022-005",
@@ -125,6 +127,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "ACMT-2017-001", "label": "'17 전문위(사물인터넷(IoT) 서비스 범위 및 회선수 산정 방안)"}, {"to": "QNA-2019-007", "label": "'19 질의회신(무선검침 서비스의 역무분류)"}],
         "source_page": 58,
         "id": "QNA-2022-007",
         "category": "질의 회신",
@@ -147,6 +150,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 질의회신"
     },
     {
+        "refs": [{"to": "QNA-2011-007", "label": "'11 질의회신(콜센터 비용의 범위)"}],
         "source_page": 59,
         "id": "QNA-2022-008",
         "category": "질의 회신",
@@ -167,6 +171,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 질의회신"
     },
     {
+        "refs": [{"to": "ACC-2021-002", "label": "'21 일원화(초고속 모뎀(또는 AP) 임대수익 배부기준)"}],
         "source_page": 286,
         "id": "QNA-2022-009",
         "category": "질의 회신",
@@ -188,6 +193,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "QNA-2021-005", "label": "'21 질의회신(임대수익 등의 역무 분류)"}],
         "source_page": 192,
         "id": "QNA-2022-010",
         "category": "질의 회신",
@@ -229,6 +235,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "QNA-2015-026", "label": "'15 질의회신(국제회선을 사용하는 서비스)"}, {"to": "ACMT-2021-001", "label": "'21 전문위(국제 인터넷망 접속에 따른 정산 대가)"}],
         "source_page": 194,
         "source_page_end": 195,
         "id": "QNA-2022-012",
@@ -251,6 +258,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "QNA-2011-007", "label": "'11 질의회신(콜센터 비용의 범위)"}],
         "source_page": 413,
         "id": "QNA-2022-013",
         "category": "질의 회신",
@@ -291,6 +299,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 질의회신"
     },
     {
+        "refs": [{"to": "QNA-2017-009", "label": "'17 질의회신(케이블방송콘텐츠 비용의 형태분류)"}],
         "id": "QNA-2022-015",
 "images": ["src_haeseol2026_p285_1ae095.jpeg"],
         "category": "질의 회신",
@@ -312,6 +321,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "ACMT-2013-003", "label": "'13 자문단(염가판매로 인한 판촉비)"}],
         "source_page": 416,
         "id": "QNA-2022-016",
         "category": "질의 회신",
@@ -394,6 +404,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "QNA-2016-012", "label": "'16 질의회신(Inbound 국제로밍수익의 서비스 분류 기준)"}, {"to": "QNA-2017-001", "label": "'17 질의회신(Inbound 국제로밍수익의 서비스 분류 기준)"}, {"to": "QNA-2021-019", "label": "'21 질의회신(Inbound 국제로밍수익)"}],
         "source_page": 69,
         "id": "QNA-2022-020",
         "category": "질의 회신",
@@ -414,6 +425,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 질의회신"
     },
     {
+        "refs": [{"to": "QNA-2013-008", "label": "'13 질의회신(App관련 역무분류)"}, {"to": "QNA-2016-013", "label": "'16 질의회신(앱 관련 기능·서비스 분류)"}, {"to": "QNA-2019-005", "label": "'19 질의회신(인공지능(AI)기술 역무분류)"}, {"to": "QNA-2022-015", "label": "'22 질의회신(콘텐츠비용)"}],
         "source_page": 70,
         "id": "QNA-2022-021",
         "category": "질의 회신",
@@ -434,6 +446,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "QNA-2016-012", "label": "'16 질의회신(Inbound 국제로밍수익의 서비스 분류 기준)"}, {"to": "QNA-2017-001", "label": "'17 질의회신(Inbound 국제로밍수익의 서비스 분류 기준)"}, {"to": "QNA-2021-019", "label": "'21 질의회신(Inbound 국제로밍수익)"}, {"to": "QNA-2022-020", "label": "'22 질의회신(Inbound 국제로밍수익 서비스 분류)"}],
         "source_page": 71,
         "id": "QNA-2022-022",
         "category": "질의 회신",

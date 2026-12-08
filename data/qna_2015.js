@@ -80,6 +80,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2015 질의회신"
     },
     {
+        "refs": [{"to": "ACMT-2014-010", "label": "'14 자문단(단말기 회계처리 일원화)"}],
         "source_page": 80,
         "id": "QNA-2015-005",
         "category": "질의 회신",

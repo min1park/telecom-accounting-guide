@@ -21,6 +21,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "ACC-2014-013", "label": "'14 일원화(MVNO 모집수수료의 서비스 분류)"}],
         "source_page": 60,
         "id": "QNA-2020-002",
         "category": "질의 회신",
@@ -42,6 +43,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2021.05_영업보고서_작성_참고자료.pdf 수록 — FY2020 질의회신"
     },
     {
+        "refs": [{"to": "ACMT-2015-006", "label": "'15 전문위(종료서비스 충당금 환입 서비스 분류)"}],
         "source_page": 60,
         "id": "QNA-2020-003",
         "category": "질의 회신",
@@ -142,6 +144,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "ACMT-2014-006", "label": "'14 자문단(LTE 자가소비 단가)"}],
         "source_page": 95,
         "id": "QNA-2020-008",
         "category": "질의 회신",
@@ -203,6 +206,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "ACMT-2013-002", "label": "'13 자문단(기지국 상면 임차료의 기능분류)"}],
         "source_page": 64,
         "id": "QNA-2020-011",
         "category": "질의 회신",
@@ -264,6 +268,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "refs": [{"to": "ACC-2014-013", "label": "'14 일원화(MVNO 모집수수료의 서비스 분류)"}],
         "source_page": 60,
         "id": "QNA-2020-014",
         "category": "질의 회신",
@@ -432,6 +437,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "refs": [{"to": "ACMT-2014-006", "label": "'14 자문단(LTE 자가소비 단가)"}],
         "id": "QNA-2020-028",
 "source_pdf": "[사전질의]FY2020_회계제도_질의답변서(사업자 제출).pdf 수록 — FY2020 질의회신",
         "category": "질의 회신",

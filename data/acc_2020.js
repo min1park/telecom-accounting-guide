@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "refs": [{"to": "ACMT-2013-002", "label": "'13 자문단(기지국 상면 임차료의 기능분류)"}],
         "source_page": 220,
         "id": "ACC-2020-001",
         "category": "회계처리 일원화 방안",
@@ -17,6 +18,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 회계처리 일원화 방안"
     },
     {
+        "refs": [{"to": "QNA-2016-016", "label": "'16 질의회신(주차위반 과태료의 기능 및 역무 분류)"}],
         "source_page": 220,
         "id": "ACC-2020-002",
         "category": "회계처리 일원화 방안",
@@ -53,6 +55,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 회계처리 일원화 방안"
     },
     {
+        "refs": [{"to": "ACC-2019-005", "label": "'19 일원화(법인세비용(별지 제2호 및 제6호 서식) 인식 방법)"}],
         "source_page": 221,
         "id": "ACC-2020-004",
         "category": "회계처리 일원화 방안",
