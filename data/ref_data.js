@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 254,
         "id": "REF-001",
 "images": ["src_guide2023_p255_441291.jpeg"],
 "source_pdf": "[가이드라인]2023.04_영업보고서_참고자료.pdf 수록 — 참고자료 (원본 역추적 태깅 2026-08)",

@@ -1,5 +1,7 @@
 window.registerData([
     {
+        "source_page": 208,
+        "source_page_end": 209,
         "id": "ACMT-2016-001",
 "images": ["src_haeseol2026_p344_65fb0c.png", "src_haeseol2026_p345_e56db2.jpeg", "src_haeseol2026_p346_487d58.jpeg", "src_haeseol2026_p347_75ea98.jpeg"],
         "category": "회계전문위원회 회의 결과",
@@ -12,6 +14,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2016 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 140,
         "id": "ACMT-2016-002",
         "category": "회계전문위원회 회의 결과",
         "year": "2016",
@@ -23,6 +26,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2016 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 172,
         "id": "ACMT-2016-004",
         "category": "회계전문위원회 회의 결과",
         "year": "2016",
@@ -34,6 +38,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2016 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 144,
         "id": "ACMT-2016-005",
         "category": "회계전문위원회 회의 결과",
         "year": "2016",
@@ -45,6 +50,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2016 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 216,
         "id": "ACMT-2016-006",
         "category": "회계전문위원회 회의 결과",
         "year": "2016",

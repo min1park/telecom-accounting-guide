@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 74,
         "id": "QNA-2017-001",
         "category": "질의 회신",
         "year": "2017",
@@ -20,6 +21,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 74,
         "id": "QNA-2017-002",
         "category": "질의 회신",
         "year": "2017",
@@ -40,6 +42,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 75,
         "id": "QNA-2017-003",
         "category": "질의 회신",
         "year": "2017",
@@ -60,6 +63,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 126,
         "id": "QNA-2017-004",
         "category": "질의 회신",
         "year": "2017",
@@ -80,6 +84,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 279,
         "id": "QNA-2017-005",
         "category": "질의 회신",
         "year": "2017",
@@ -99,6 +104,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 77,
         "id": "QNA-2017-006",
         "category": "질의 회신",
         "year": "2017",
@@ -118,6 +124,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 77,
+        "source_page_end": 78,
         "id": "QNA-2017-007",
         "category": "질의 회신",
         "year": "2017",
@@ -138,6 +146,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 78,
         "id": "QNA-2017-008",
         "category": "질의 회신",
         "year": "2017",
@@ -156,6 +165,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 129,
         "id": "QNA-2017-009",
         "category": "질의 회신",
         "year": "2017",
@@ -175,6 +185,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 79,
         "id": "QNA-2017-010",
         "category": "질의 회신",
         "year": "2017",
@@ -194,6 +205,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 130,
         "id": "QNA-2017-011",
         "category": "질의 회신",
         "year": "2017",
@@ -213,6 +225,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 80,
         "id": "QNA-2017-012",
         "category": "질의 회신",
         "year": "2017",
@@ -233,6 +246,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 131,
         "id": "QNA-2017-013",
         "category": "질의 회신",
         "year": "2017",
@@ -252,6 +266,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 81,
         "id": "QNA-2017-014",
         "category": "질의 회신",
         "year": "2017",
@@ -271,6 +286,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 132,
         "id": "QNA-2017-015",
         "category": "질의 회신",
         "year": "2017",
@@ -291,6 +307,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 132,
         "id": "QNA-2017-016",
         "category": "질의 회신",
         "year": "2017",
@@ -311,6 +328,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 133,
         "id": "QNA-2017-017",
         "category": "질의 회신",
         "year": "2017",
@@ -329,6 +347,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2017 질의회신"
     },
     {
+        "source_page": 278,
         "id": "QNA-2017-019",
         "category": "질의 회신",
         "year": "2017",

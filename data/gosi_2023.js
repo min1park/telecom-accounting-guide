@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 134,
         "id": "GOSI-2023-001",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -13,6 +14,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
         "id": "GOSI-2023-002",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -26,6 +28,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
         "id": "GOSI-2023-003",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -39,6 +42,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
         "id": "GOSI-2023-004",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -52,6 +56,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
         "id": "GOSI-2023-005",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -65,6 +70,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
         "id": "GOSI-2023-006",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -78,6 +84,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
         "id": "GOSI-2023-007",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -91,6 +98,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
         "id": "GOSI-2023-008",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -104,6 +112,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-009",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -117,6 +126,7 @@ window.registerData([
         "source_pdf": "원본 미확인 — 프로젝트 외 원본 추정 (FY2023 검증결과 지적사항)"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-010",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -130,6 +140,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-011",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -143,6 +154,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
+        "source_page_end": 136,
         "id": "GOSI-2023-012",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -156,6 +169,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-013",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -169,6 +183,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-014",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -182,6 +197,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-015",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -195,6 +211,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-016",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -208,6 +225,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-017",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -221,6 +239,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-018",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -234,6 +253,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
+        "source_page_end": 136,
         "id": "GOSI-2023-019",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -247,6 +268,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 136,
         "id": "GOSI-2023-020",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -260,6 +282,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
+        "source_page_end": 137,
         "id": "GOSI-2023-021",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -273,6 +297,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 136,
         "id": "GOSI-2023-022",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -286,6 +311,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 136,
         "id": "GOSI-2023-023",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -299,6 +325,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 136,
         "id": "GOSI-2023-024",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -312,6 +339,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 136,
         "id": "GOSI-2023-025",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -325,6 +353,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 136,
         "id": "GOSI-2023-026",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -338,6 +367,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
+        "source_page_end": 136,
         "id": "GOSI-2023-027",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -351,6 +382,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
+        "source_page_end": 136,
         "id": "GOSI-2023-028",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -364,6 +397,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 170,
         "id": "GOSI-2023-029",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -377,6 +411,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 137,
+        "source_page_end": 138,
         "id": "GOSI-2023-030",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -390,6 +426,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 170,
         "id": "GOSI-2023-031",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -403,6 +440,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 237,
         "id": "GOSI-2023-032",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -416,6 +454,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 237,
         "id": "GOSI-2023-033",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -429,6 +468,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 237,
         "id": "GOSI-2023-034",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -442,6 +482,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 237,
         "id": "GOSI-2023-035",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -455,6 +496,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 237,
         "id": "GOSI-2023-036",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -468,6 +510,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 237,
         "id": "GOSI-2023-037",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -481,6 +524,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 253,
         "id": "GOSI-2023-038",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -494,6 +538,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 263,
+        "source_page_end": 267,
         "id": "GOSI-2023-039",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -507,6 +553,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 263,
+        "source_page_end": 265,
         "id": "GOSI-2023-040",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -520,6 +568,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 263,
         "id": "GOSI-2023-041",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -533,6 +582,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 263,
         "id": "GOSI-2023-042",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -546,6 +596,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 263,
         "id": "GOSI-2023-043",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -572,6 +623,7 @@ window.registerData([
         "source_pdf": "원본 미확인 — 프로젝트 외 원본 추정 (FY2023 검증결과 지적사항)"
     },
     {
+        "source_page": 263,
         "id": "GOSI-2023-045",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -585,6 +637,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 264,
         "id": "GOSI-2023-046",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -598,6 +651,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 264,
         "id": "GOSI-2023-047",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -611,6 +665,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 263,
+        "source_page_end": 267,
         "id": "GOSI-2023-048",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -624,6 +680,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 263,
+        "source_page_end": 266,
         "id": "GOSI-2023-049",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -637,6 +695,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 264,
         "id": "GOSI-2023-050",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -650,6 +709,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 264,
         "id": "GOSI-2023-051",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -663,6 +723,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 264,
         "id": "GOSI-2023-052",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -676,6 +737,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 264,
         "id": "GOSI-2023-053",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -702,6 +764,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 265,
         "id": "GOSI-2023-055",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -715,6 +778,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 265,
         "id": "GOSI-2023-056",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -728,6 +792,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 265,
         "id": "GOSI-2023-057",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -741,6 +806,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 266,
         "id": "GOSI-2023-058",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -754,6 +820,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 266,
         "id": "GOSI-2023-059",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -767,6 +834,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 266,
         "id": "GOSI-2023-060",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -780,6 +848,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 266,
         "id": "GOSI-2023-061",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -793,6 +862,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 266,
+        "source_page_end": 267,
         "id": "GOSI-2023-062",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -806,6 +877,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 266,
+        "source_page_end": 267,
         "id": "GOSI-2023-063",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -819,6 +892,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 368,
         "id": "GOSI-2023-064",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -832,6 +906,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 368,
         "id": "GOSI-2023-065",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -845,6 +920,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 368,
         "id": "GOSI-2023-066",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -858,6 +934,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 368,
         "id": "GOSI-2023-067",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -871,6 +948,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 394,
         "id": "GOSI-2023-068",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -884,6 +962,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 394,
         "id": "GOSI-2023-069",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -897,6 +976,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 394,
         "id": "GOSI-2023-070",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -910,6 +990,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 395,
         "id": "GOSI-2023-071",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -923,6 +1004,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 394,
+        "source_page_end": 395,
         "id": "GOSI-2023-072",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -936,6 +1019,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 134,
         "id": "GOSI-2023-073",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -949,6 +1033,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 395,
         "id": "GOSI-2023-074",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -962,6 +1047,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 395,
         "id": "GOSI-2023-075",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -975,6 +1061,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 395,
         "id": "GOSI-2023-076",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -988,6 +1075,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 393,
+        "source_page_end": 395,
         "id": "GOSI-2023-077",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1001,6 +1090,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 395,
         "id": "GOSI-2023-078",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1014,6 +1104,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 396,
         "id": "GOSI-2023-079",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1027,6 +1118,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 395,
+        "source_page_end": 396,
         "id": "GOSI-2023-080",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1040,6 +1133,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 396,
         "id": "GOSI-2023-081",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1053,6 +1147,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 396,
         "id": "GOSI-2023-082",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1066,6 +1161,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 396,
         "id": "GOSI-2023-083",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1079,6 +1175,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 396,
         "id": "GOSI-2023-084",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1092,6 +1189,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 396,
         "id": "GOSI-2023-085",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1105,6 +1203,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 397,
         "id": "GOSI-2023-086",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1118,6 +1217,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 397,
         "id": "GOSI-2023-087",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1131,6 +1231,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 397,
         "id": "GOSI-2023-088",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1144,6 +1245,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 397,
         "id": "GOSI-2023-089",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1157,6 +1259,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 397,
         "id": "GOSI-2023-090",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1170,6 +1273,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 449,
+        "source_page_end": 450,
         "id": "GOSI-2023-091",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1183,6 +1288,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 449,
+        "source_page_end": 450,
         "id": "GOSI-2023-092",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1196,6 +1303,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 449,
+        "source_page_end": 450,
         "id": "GOSI-2023-093",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1209,6 +1318,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 458,
         "id": "GOSI-2023-094",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1222,6 +1332,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 458,
         "id": "GOSI-2023-095",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1235,6 +1346,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 459,
         "id": "GOSI-2023-096",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1248,6 +1360,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 490,
         "id": "GOSI-2023-097",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1261,6 +1374,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 501,
         "id": "GOSI-2023-098",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1274,6 +1388,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 505,
         "id": "GOSI-2023-099",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1287,6 +1402,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 507,
         "id": "GOSI-2023-100",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1300,6 +1416,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 507,
         "id": "GOSI-2023-101",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1313,6 +1430,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 529,
         "id": "GOSI-2023-102",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1326,6 +1444,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 529,
         "id": "GOSI-2023-103",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1339,6 +1458,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 540,
         "id": "GOSI-2023-104",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1350,6 +1470,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 540,
         "id": "GOSI-2023-105",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1361,6 +1482,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 544,
         "id": "GOSI-2023-106",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1374,6 +1496,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 559,
         "id": "GOSI-2023-107",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1387,6 +1510,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 560,
         "id": "GOSI-2023-108",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1400,6 +1524,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 560,
         "id": "GOSI-2023-109",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1413,6 +1538,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 589,
         "id": "GOSI-2023-110",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1426,6 +1552,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 589,
         "id": "GOSI-2023-111",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1439,6 +1566,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 589,
         "id": "GOSI-2023-112",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1452,6 +1580,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 589,
         "id": "GOSI-2023-113",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1465,6 +1594,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 589,
         "id": "GOSI-2023-114",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1478,6 +1608,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 589,
         "id": "GOSI-2023-115",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1491,6 +1622,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 589,
         "id": "GOSI-2023-116",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1504,6 +1636,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 589,
         "id": "GOSI-2023-117",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1517,6 +1650,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 600,
         "id": "GOSI-2023-118",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1530,6 +1664,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 606,
         "id": "GOSI-2023-119",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",
@@ -1543,6 +1678,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 검증결과 지적사항"
     },
     {
+        "source_page": 135,
         "id": "GOSI-2023-120",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2023",

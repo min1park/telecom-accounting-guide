@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 134,
         "id": "ACMT-2021-001",
         "category": "회계전문위원회 회의 결과",
         "year": "2021",
@@ -11,6 +12,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 143,
         "id": "ACMT-2021-002",
         "category": "회계전문위원회 회의 결과",
         "year": "2021",
@@ -22,6 +24,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 145,
+        "source_page_end": 146,
         "id": "ACMT-2021-003",
         "category": "회계전문위원회 회의 결과",
         "year": "2021",
@@ -44,6 +48,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 156,
+        "source_page_end": 157,
         "id": "",
         "category": "회계전문위원회 회의 결과",
         "year": "2021",
@@ -55,6 +61,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 158,
         "id": "",
         "category": "회계전문위원회 회의 결과",
         "year": "2021",

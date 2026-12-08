@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 230,
         "id": "ACC-2022-001",
         "category": "회계처리 일원화 방안",
         "year": "2022",
@@ -18,6 +19,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 회계처리 일원화 방안"
     },
     {
+        "source_page": 571,
         "id": "ACC-2022-002",
         "category": "회계처리 일원화 방안",
         "year": "2022",

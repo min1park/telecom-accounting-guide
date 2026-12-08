@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 443,
         "id": "ACMT-2024-001",
         "category": "회계전문위원회 회의 결과",
         "year": "2024",
@@ -61,6 +62,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2024 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 380,
         "id": "ACMT-2024-007",
         "category": "회계전문위원회 회의 결과",
         "year": "2024",
@@ -83,6 +85,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2024 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 289,
+        "source_page_end": 290,
         "id": "",
         "category": "회계전문위원회 회의 결과",
         "year": "2024",
@@ -94,6 +98,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2024 회계전문위원회 회의 결과 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 510,
+        "source_page_end": 512,
         "id": "ACMT-2024-09-1",
         "category": "회계전문위원회 회의 결과",
         "year": "2024",
@@ -114,6 +120,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2024 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 584,
+        "source_page_end": 587,
         "id": "ACMT-2024-09-2",
         "category": "회계전문위원회 회의 결과",
         "year": "2024",

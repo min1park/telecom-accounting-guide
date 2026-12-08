@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 213,
         "id": "ACMT-2012-001",
         "category": "회계전문위원회 회의 결과",
         "year": "2012",
@@ -11,6 +12,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 214,
+        "source_page_end": 216,
         "id": "ACMT-2012-002",
         "category": "회계전문위원회 회의 결과",
         "year": "2012",
@@ -22,6 +25,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 217,
         "id": "ACMT-2012-003",
         "category": "회계전문위원회 회의 결과",
         "year": "2012",
@@ -33,6 +37,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 218,
         "id": "ACMT-2012-006",
         "category": "회계전문위원회 회의 결과",
         "year": "2012",
@@ -44,6 +49,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 219,
         "id": "ACMT-2012-004",
         "category": "회계전문위원회 회의 결과",
         "year": "2012",

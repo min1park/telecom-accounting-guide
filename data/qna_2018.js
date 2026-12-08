@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 65,
         "id": "QNA-2018-001",
         "category": "질의 회신",
         "year": "2018",
@@ -20,6 +21,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2018 질의회신"
     },
     {
+        "source_page": 65,
         "id": "QNA-2018-002",
         "category": "질의 회신",
         "year": "2018",
@@ -40,6 +42,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2018 질의회신"
     },
     {
+        "source_page": 66,
         "id": "QNA-2018-003",
         "category": "질의 회신",
         "year": "2018",
@@ -60,6 +63,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2018 질의회신"
     },
     {
+        "source_page": 66,
         "id": "QNA-2018-004",
         "category": "질의 회신",
         "year": "2018",

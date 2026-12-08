@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 224,
         "id": "ACC-2014-001",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -17,6 +18,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 224,
         "id": "ACC-2014-002",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -33,6 +35,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 224,
         "id": "ACC-2014-003",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -48,6 +51,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 224,
         "id": "ACC-2014-004",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -63,6 +67,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 231,
         "id": "ACC-2014-005",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -78,6 +83,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 225,
         "id": "ACC-2014-006",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -94,6 +100,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 225,
         "id": "ACC-2014-007",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -110,6 +117,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 232,
         "id": "ACC-2014-008",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -125,6 +133,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 226,
         "id": "ACC-2014-009",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -141,6 +150,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 233,
         "id": "ACC-2014-010",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -157,6 +167,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 226,
         "id": "ACC-2014-011",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -173,6 +184,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 227,
         "id": "ACC-2014-012",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -189,6 +201,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 234,
         "id": "ACC-2014-013",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -205,6 +218,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 234,
         "id": "ACC-2014-014",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -236,6 +250,7 @@ window.registerData([
         ]
     },
     {
+        "source_page": 228,
         "id": "ACC-2014-016",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -251,6 +266,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 228,
         "id": "ACC-2014-017",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -267,6 +283,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 228,
         "id": "ACC-2014-018",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -283,6 +300,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 228,
         "id": "ACC-2014-019",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -299,6 +317,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 229,
         "id": "ACC-2014-020",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -315,6 +334,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 229,
         "id": "ACC-2014-021",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -331,6 +351,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 229,
         "id": "ACC-2014-022",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -347,6 +368,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 229,
         "id": "ACC-2014-023",
         "category": "회계처리 일원화 방안",
         "year": "2014",
@@ -362,6 +384,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계처리 일원화 방안"
     },
     {
+        "source_page": 229,
         "id": "ACC-2014-024",
         "category": "회계처리 일원화 방안",
         "year": "2014",

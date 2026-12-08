@@ -40,6 +40,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2021.05_영업보고서_작성_참고자료.pdf 수록 — FY2019 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 150,
+        "source_page_end": 151,
         "id": "ACMT-2019-03",
         "category": "회계전문위원회 회의 결과",
         "year": "2019",
@@ -58,6 +60,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2021.05_영업보고서_작성_참고자료.pdf 수록 — FY2019 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 152,
+        "source_page_end": 153,
         "id": "ACMT-2019-04",
 "images": ["src_guide2022_p176_dd2616.jpeg"],
         "category": "회계전문위원회 회의 결과",
@@ -79,6 +83,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2021.05_영업보고서_작성_참고자료.pdf 수록 — FY2019 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 154,
+        "source_page_end": 155,
         "id": "ACMT-2019-05",
         "category": "회계전문위원회 회의 결과",
         "year": "2019",

@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 173,
         "id": "QNA-2012-001",
         "category": "질의 회신",
         "year": "2012",
@@ -17,6 +18,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 질의회신"
     },
     {
+        "source_page": 127,
         "id": "QNA-2012-002",
         "category": "질의 회신",
         "year": "2012",
@@ -36,6 +38,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 질의회신"
     },
     {
+        "source_page": 135,
         "id": "QNA-2012-003",
         "category": "질의 회신",
         "year": "2012",
@@ -53,6 +56,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 질의회신"
     },
     {
+        "source_page": 132,
         "id": "QNA-2012-004",
         "category": "질의 회신",
         "year": "2012",
@@ -72,6 +76,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 질의회신"
     },
     {
+        "source_page": 133,
         "id": "QNA-2012-005",
         "category": "질의 회신",
         "year": "2012",
@@ -89,6 +94,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 질의회신"
     },
     {
+        "source_page": 270,
         "id": "QNA-2012-006",
         "category": "질의 회신",
         "year": "2012",
@@ -106,6 +112,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 질의회신"
     },
     {
+        "source_page": 129,
         "id": "QNA-2012-007",
         "category": "질의 회신",
         "year": "2012",

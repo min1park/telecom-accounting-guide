@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 235,
         "id": "GOSI-2014-001",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -15,6 +16,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 235,
         "id": "GOSI-2014-002",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -30,6 +32,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 48,
         "id": "GOSI-2014-003",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -45,6 +48,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 167,
         "id": "GOSI-2014-004",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -61,6 +65,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 48,
         "id": "GOSI-2014-005",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -76,6 +81,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 48,
         "id": "GOSI-2014-006",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -92,6 +98,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 48,
         "id": "GOSI-2014-007",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -107,6 +114,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 48,
         "id": "GOSI-2014-008",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -122,6 +130,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 48,
         "id": "GOSI-2014-009",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -137,6 +146,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 48,
         "id": "GOSI-2014-010",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -153,6 +163,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 49,
         "id": "GOSI-2014-011",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -168,6 +179,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 49,
         "id": "GOSI-2014-012",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -183,6 +195,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 49,
         "id": "GOSI-2014-013",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -198,6 +211,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 49,
         "id": "GOSI-2014-014",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -213,6 +227,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 49,
         "id": "GOSI-2014-015",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -229,6 +244,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 49,
         "id": "GOSI-2014-016",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -244,6 +260,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 49,
+        "source_page_end": 50,
         "id": "GOSI-2014-017",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -260,6 +278,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 352,
         "id": "GOSI-2014-018",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -275,6 +294,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 257,
         "id": "GOSI-2014-019",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -291,6 +311,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 50,
         "id": "GOSI-2014-020",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -307,6 +328,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 257,
         "id": "GOSI-2014-021",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -323,6 +345,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 50,
         "id": "GOSI-2014-022",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -338,6 +361,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 50,
         "id": "GOSI-2014-023",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -354,6 +378,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 50,
         "id": "GOSI-2014-024",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -370,6 +395,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 50,
         "id": "GOSI-2014-025",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -385,6 +411,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-026",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -401,6 +428,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 50,
         "id": "GOSI-2014-027",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -416,6 +444,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 366,
+        "source_page_end": 367,
         "id": "GOSI-2014-028",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -431,6 +461,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 366,
         "id": "GOSI-2014-029",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -446,6 +477,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 50,
         "id": "GOSI-2014-030",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -461,6 +493,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 365,
         "id": "GOSI-2014-031",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -477,6 +510,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
         "id": "GOSI-2014-032",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -492,6 +526,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
         "id": "GOSI-2014-033",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -508,6 +543,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
         "id": "GOSI-2014-034",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -525,6 +561,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
         "id": "GOSI-2014-035",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -540,6 +577,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 365,
+        "source_page_end": 366,
         "id": "GOSI-2014-036",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -555,6 +594,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-037",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -571,6 +611,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
         "id": "GOSI-2014-038",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -585,6 +626,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-039",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -600,6 +642,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
         "id": "GOSI-2014-040",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -616,6 +659,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
         "id": "GOSI-2014-041",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -632,6 +676,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
+        "source_page_end": 52,
         "id": "GOSI-2014-042",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -647,6 +693,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
+        "source_page_end": 52,
         "id": "GOSI-2014-043",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -662,6 +710,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 52,
         "id": "GOSI-2014-044",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -677,6 +726,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 51,
+        "source_page_end": 52,
         "id": "GOSI-2014-045",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -692,6 +743,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 52,
         "id": "GOSI-2014-046",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -708,6 +760,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 52,
         "id": "GOSI-2014-047",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -724,6 +777,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 234,
         "id": "GOSI-2014-048",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -739,6 +793,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 52,
         "id": "GOSI-2014-049",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -754,6 +809,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 386,
         "id": "GOSI-2014-050",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -770,6 +826,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 30,
+        "source_page_end": 31,
         "id": "GOSI-2014-051",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -787,6 +845,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 53,
         "id": "GOSI-2014-052",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -802,6 +861,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 53,
         "id": "GOSI-2014-053",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -817,6 +877,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 53,
         "id": "GOSI-2014-054",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -832,6 +893,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-055",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -847,6 +909,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-056",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -863,6 +926,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 53,
         "id": "GOSI-2014-057",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -879,6 +943,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 53,
         "id": "GOSI-2014-058",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -895,6 +960,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 54,
         "id": "GOSI-2014-059",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -911,6 +977,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 234,
         "id": "GOSI-2014-060",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -926,6 +993,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 54,
         "id": "GOSI-2014-061",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -941,6 +1009,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 54,
         "id": "GOSI-2014-062",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -957,6 +1026,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 53,
+        "source_page_end": 54,
         "id": "GOSI-2014-063",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -972,6 +1043,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 257,
         "id": "GOSI-2014-064",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -988,6 +1060,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
+        "source_page_end": 386,
         "id": "GOSI-2014-065",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1003,6 +1077,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-066",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1019,6 +1094,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 257,
         "id": "GOSI-2014-067",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1034,6 +1110,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 55,
         "id": "GOSI-2014-068",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1049,6 +1126,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 55,
         "id": "GOSI-2014-069",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1064,6 +1142,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 55,
         "id": "GOSI-2014-070",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1079,6 +1158,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 55,
         "id": "GOSI-2014-071",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1095,6 +1175,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 366,
+        "source_page_end": 367,
         "id": "GOSI-2014-072",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1110,6 +1192,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 190,
         "id": "GOSI-2014-073",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1125,6 +1208,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 56,
         "id": "GOSI-2014-074",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1141,6 +1225,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 56,
         "id": "GOSI-2014-075",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1156,6 +1241,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 256,
+        "source_page_end": 257,
         "id": "GOSI-2014-076",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1171,6 +1258,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 234,
         "id": "GOSI-2014-077",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1186,6 +1274,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 131,
         "id": "GOSI-2014-078",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1201,6 +1290,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 56,
         "id": "GOSI-2014-079",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1217,6 +1307,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 56,
         "id": "GOSI-2014-080",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1232,6 +1323,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 56,
         "id": "GOSI-2014-081",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1247,6 +1339,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 56,
         "id": "GOSI-2014-082",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1262,6 +1355,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 57,
         "id": "GOSI-2014-083",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1278,6 +1372,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 57,
         "id": "GOSI-2014-084",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1293,6 +1388,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 57,
         "id": "GOSI-2014-085",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1309,6 +1405,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 57,
         "id": "GOSI-2014-086",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1324,6 +1421,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 57,
         "id": "GOSI-2014-087",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1340,6 +1438,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 57,
         "id": "GOSI-2014-088",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1355,6 +1454,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 365,
         "id": "GOSI-2014-089",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1371,6 +1471,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 57,
+        "source_page_end": 58,
         "id": "GOSI-2014-090",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1386,6 +1488,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 57,
         "id": "GOSI-2014-091",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1402,6 +1505,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 456,
         "id": "GOSI-2014-092",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1418,6 +1522,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 58,
         "id": "GOSI-2014-093",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1434,6 +1539,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 58,
         "id": "GOSI-2014-094",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1450,6 +1556,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 58,
         "id": "GOSI-2014-095",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1465,6 +1572,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 58,
         "id": "GOSI-2014-096",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1480,6 +1588,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 386,
+        "source_page_end": 387,
         "id": "GOSI-2014-097",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1497,6 +1607,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
+        "source_page_end": 386,
         "id": "GOSI-2014-098",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1513,6 +1625,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-099",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1529,6 +1642,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 235,
         "id": "GOSI-2014-100",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1544,6 +1658,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 234,
         "id": "GOSI-2014-101",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1559,6 +1674,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-102",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1574,6 +1690,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-103",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1589,6 +1706,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-104",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1604,6 +1722,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-105",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1619,6 +1738,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 56,
         "id": "GOSI-2014-106",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1634,6 +1754,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 56,
         "id": "GOSI-2014-107",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1649,6 +1770,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-108",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1665,6 +1787,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-109",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1680,6 +1803,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-110",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1695,6 +1819,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-111",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1710,6 +1835,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 59,
         "id": "GOSI-2014-112",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1725,6 +1851,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 60,
         "id": "GOSI-2014-113",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1740,6 +1867,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 60,
         "id": "GOSI-2014-114",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1756,6 +1884,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 386,
         "id": "GOSI-2014-115",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1771,6 +1900,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-116",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1787,6 +1917,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 60,
         "id": "GOSI-2014-117",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1802,6 +1933,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 60,
         "id": "GOSI-2014-118",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1817,6 +1949,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 386,
         "id": "GOSI-2014-119",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1833,6 +1966,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 60,
         "id": "GOSI-2014-120",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1849,6 +1983,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 60,
         "id": "GOSI-2014-121",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1864,6 +1999,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 132,
         "id": "GOSI-2014-122",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1877,6 +2013,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 234,
         "id": "GOSI-2014-123",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1891,6 +2028,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 234,
         "id": "GOSI-2014-124",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1906,6 +2044,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 234,
         "id": "GOSI-2014-125",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1920,6 +2059,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 235,
         "id": "GOSI-2014-126",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1934,6 +2074,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 257,
         "id": "GOSI-2014-127",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1947,6 +2088,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 257,
         "id": "GOSI-2014-128",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1965,6 +2107,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 272,
         "id": "GOSI-2014-129",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1978,6 +2121,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 365,
         "id": "GOSI-2014-130",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -1994,6 +2138,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 366,
         "id": "GOSI-2014-131",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -2010,6 +2155,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 366,
         "id": "GOSI-2014-132",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -2025,6 +2171,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 385,
         "id": "GOSI-2014-133",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -2038,6 +2185,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 386,
         "id": "GOSI-2014-134",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -2053,6 +2201,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 386,
         "id": "GOSI-2014-135",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",
@@ -2078,6 +2227,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2014 검증결과 지적사항"
     },
     {
+        "source_page": 386,
         "id": "GOSI-2014-136",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2014",

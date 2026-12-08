@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 554,
         "id": "ACC-2018-001",
         "category": "회계처리 일원화 방안",
         "year": "2018",
@@ -15,6 +16,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2018 회계처리 일원화 방안 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 231,
         "id": "ACC-2018-002",
         "category": "회계처리 일원화 방안",
         "year": "2018",
@@ -34,6 +36,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2018 회계처리 일원화 방안"
     },
     {
+        "source_page": 231,
         "id": "ACC-2018-003",
         "category": "회계처리 일원화 방안",
         "year": "2018",
@@ -50,6 +53,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2018 회계처리 일원화 방안"
     },
     {
+        "source_page": 232,
         "id": "ACC-2018-004",
         "category": "회계처리 일원화 방안",
         "year": "2018",
@@ -66,6 +70,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2018 회계처리 일원화 방안"
     },
     {
+        "source_page": 235,
         "id": "ACC-2018-005",
         "category": "회계처리 일원화 방안",
         "year": "2018",

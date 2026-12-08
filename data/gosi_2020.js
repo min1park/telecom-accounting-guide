@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 261,
         "id": "GOSI-2020-001",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -13,6 +14,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
         "id": "GOSI-2020-002",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -26,6 +28,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 8,
         "id": "GOSI-2020-003",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -39,6 +42,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
         "id": "GOSI-2020-004",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -52,6 +56,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
         "id": "GOSI-2020-005",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -65,6 +70,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
         "id": "GOSI-2020-006",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -78,6 +84,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
         "id": "GOSI-2020-007",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -91,6 +98,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
         "id": "GOSI-2020-008",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -104,6 +112,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
         "id": "GOSI-2020-009",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -117,6 +126,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
         "id": "GOSI-2020-010",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -130,6 +140,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
+        "source_page_end": 14,
         "id": "GOSI-2020-011",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -143,6 +155,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
+        "source_page_end": 14,
         "id": "GOSI-2020-012",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -156,6 +170,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 13,
+        "source_page_end": 14,
         "id": "GOSI-2020-013",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -169,6 +185,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 14,
         "id": "GOSI-2020-014",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -182,6 +199,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 14,
         "id": "GOSI-2020-015",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -195,6 +213,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 14,
         "id": "GOSI-2020-016",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -208,6 +227,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 14,
         "id": "GOSI-2020-017",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -221,6 +241,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 261,
         "id": "GOSI-2020-018",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -234,6 +255,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 262,
         "id": "GOSI-2020-019",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -247,6 +269,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 14,
         "id": "GOSI-2020-020",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -260,6 +283,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 14,
         "id": "GOSI-2020-021",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -273,6 +297,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 458,
         "id": "GOSI-2020-022",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -286,6 +311,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 14,
         "id": "GOSI-2020-023",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -299,6 +325,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 14,
         "id": "GOSI-2020-024",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -312,6 +339,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 391,
         "id": "GOSI-2020-025",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -325,6 +353,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 391,
         "id": "GOSI-2020-026",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -338,6 +367,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
         "id": "GOSI-2020-027",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -351,6 +381,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
         "id": "GOSI-2020-028",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -364,6 +395,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
         "id": "GOSI-2020-029",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -377,6 +409,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
         "id": "GOSI-2020-030",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -390,6 +423,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
         "id": "GOSI-2020-031",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -403,6 +437,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 448,
+        "source_page_end": 449,
         "id": "GOSI-2020-032",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -416,6 +452,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
         "id": "GOSI-2020-033",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -429,6 +466,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 448,
+        "source_page_end": 449,
         "id": "GOSI-2020-034",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -442,6 +481,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
         "id": "GOSI-2020-035",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -455,6 +495,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
         "id": "GOSI-2020-036",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -468,6 +509,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
+        "source_page_end": 17,
         "id": "GOSI-2020-037",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -481,6 +524,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
         "id": "GOSI-2020-038",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -494,6 +538,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
         "id": "GOSI-2020-039",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -507,6 +552,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
         "id": "GOSI-2020-040",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -520,6 +566,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 7,
         "id": "GOSI-2020-041",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -533,6 +580,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
         "id": "GOSI-2020-042",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -546,6 +594,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
         "id": "GOSI-2020-043",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -559,6 +608,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
+        "source_page_end": 17,
         "id": "GOSI-2020-044",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -572,6 +623,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
         "id": "GOSI-2020-045",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -585,6 +637,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 261,
         "id": "GOSI-2020-046",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -598,6 +651,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
         "id": "GOSI-2020-047",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -611,6 +665,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 17,
         "id": "GOSI-2020-048",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -624,6 +679,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
+        "source_page_end": 18,
         "id": "GOSI-2020-049",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -637,6 +694,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 17,
         "id": "GOSI-2020-050",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -650,6 +708,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 17,
         "id": "GOSI-2020-051",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -663,6 +722,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 391,
+        "source_page_end": 392,
         "id": "GOSI-2020-052",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -676,6 +737,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
+        "source_page_end": 17,
         "id": "GOSI-2020-053",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -689,6 +752,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 16,
+        "source_page_end": 17,
         "id": "GOSI-2020-054",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -702,6 +767,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 366,
+        "source_page_end": 367,
         "id": "GOSI-2020-055",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -715,6 +782,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 17,
         "id": "GOSI-2020-056",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -728,6 +796,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 17,
+        "source_page_end": 18,
         "id": "GOSI-2020-057",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -741,6 +811,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 17,
+        "source_page_end": 18,
         "id": "GOSI-2020-058",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -754,6 +826,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 18,
         "id": "GOSI-2020-059",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -767,6 +840,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 15,
+        "source_page_end": 18,
         "id": "GOSI-2020-060",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -780,6 +855,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 18,
         "id": "GOSI-2020-061",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -793,6 +869,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 132,
         "id": "GOSI-2020-062",
 "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항 (원본 역추적 태깅 2026-08)",
         "category": "영업보고서 검증결과 지적사항",
@@ -806,6 +883,7 @@ window.registerData([
         ]
     },
     {
+        "source_page": 18,
         "id": "GOSI-2020-063",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -819,6 +897,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 18,
         "id": "GOSI-2020-064",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -832,6 +911,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 17,
+        "source_page_end": 18,
         "id": "GOSI-2020-065",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -845,6 +926,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 18,
         "id": "GOSI-2020-066",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -858,6 +940,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 19,
         "id": "GOSI-2020-067",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -871,6 +954,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 19,
         "id": "GOSI-2020-068",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -884,6 +968,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 19,
         "id": "GOSI-2020-069",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -897,6 +982,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 19,
         "id": "GOSI-2020-070",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -910,6 +996,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 19,
         "id": "GOSI-2020-071",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -923,6 +1010,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 19,
         "id": "GOSI-2020-072",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -936,6 +1024,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 19,
         "id": "GOSI-2020-073",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -949,6 +1038,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 262,
         "id": "GOSI-2020-074",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -962,6 +1052,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 19,
         "id": "GOSI-2020-075",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -975,6 +1066,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 262,
         "id": "GOSI-2020-076",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -988,6 +1080,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 261,
         "id": "GOSI-2020-077",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -1001,6 +1094,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 20,
         "id": "GOSI-2020-078",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -1014,6 +1108,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 20,
         "id": "GOSI-2020-079",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -1027,6 +1122,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 20,
         "id": "GOSI-2020-080",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -1040,6 +1136,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 20,
         "id": "GOSI-2020-081",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -1053,6 +1150,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 20,
         "id": "GOSI-2020-082",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -1066,6 +1164,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 392,
         "id": "GOSI-2020-083",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -1079,6 +1178,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 20,
         "id": "GOSI-2020-084",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",
@@ -1092,6 +1192,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 검증결과 지적사항"
     },
     {
+        "source_page": 236,
         "id": "GOSI-2020-085",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2020",

@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 557,
         "id": "ACMT-2022-001",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
@@ -11,6 +12,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 485,
         "id": "ACMT-2022-02-1",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
@@ -51,6 +53,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 225,
         "id": "ACMT-2022-03-1",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
@@ -71,6 +74,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 427,
         "id": "ACMT-2022-03-2",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
@@ -102,6 +106,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 482,
+        "source_page_end": 483,
         "id": "ACMT-2022-005",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
@@ -132,6 +138,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 회계전문위원회 회의 결과 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 234,
         "id": "ACMT-2022-06-2",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
@@ -151,6 +158,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2018.03_영업보고서_작성_참고자료.pdf 수록 — FY2022 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 87,
         "id": "ACMT-2022-06-3",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
@@ -170,6 +178,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2022 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 350,
+        "source_page_end": 351,
         "id": "ACMT-2022-06-4",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",
@@ -236,6 +246,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 회계전문위원회 회의 결과 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 336,
         "id": "ACMT-2022-08-2",
 "images": ["src_haeseol2026_p337_95ed8e.png"],
         "category": "회계전문위원회 회의 결과",
@@ -256,6 +267,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2022 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 341,
+        "source_page_end": 342,
         "id": "ACMT-2022-08-3",
         "category": "회계전문위원회 회의 결과",
         "year": "2022",

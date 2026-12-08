@@ -3,6 +3,7 @@
 // 소속 entry가 확정된 그림은 해당 카테고리 entry에 직접 부착하고 여기서 제외한다
 window.registerData([
     {
+        "source_page": 4,
         "id": "FIG-haeseol2026-p004-988ebb",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.4 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -17,6 +18,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 28,
         "id": "FIG-haeseol2026-p028-aa4687",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.28 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -31,6 +33,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 29,
         "id": "FIG-haeseol2026-p029-b3201c",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.29 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -45,6 +48,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 30,
         "id": "FIG-haeseol2026-p030-c48551",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.30 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -59,6 +63,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 31,
         "id": "FIG-haeseol2026-p031-6e1d35",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.31 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -73,6 +78,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 32,
         "id": "FIG-haeseol2026-p032-cb1454",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.32 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -87,6 +93,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 33,
         "id": "FIG-haeseol2026-p033-051856",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.33 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -115,6 +122,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 51,
         "id": "FIG-haeseol2026-p051-48a579",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.51 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -129,6 +137,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 51,
         "id": "FIG-haeseol2026-p051-8a1379",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.51 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -143,6 +152,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 52,
         "id": "FIG-haeseol2026-p052-0d0142",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.52 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -157,6 +167,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 88,
         "id": "FIG-haeseol2026-p088-e05338",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.88 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",
@@ -171,6 +182,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 105,
         "id": "FIG-haeseol2026-p105-831b0d",
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf p.105 — 원본 그림 자동 추출(2026-09)",
         "category": "원본 그림·도해",

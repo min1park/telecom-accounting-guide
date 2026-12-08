@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 166,
         "id": "GOSI-2012-001",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -13,6 +14,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 166,
         "id": "GOSI-2012-002",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -27,6 +29,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 166,
         "id": "GOSI-2012-003",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -40,6 +43,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 602,
         "id": "GOSI-2012-004",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -53,6 +57,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 255,
         "id": "GOSI-2012-005",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -69,6 +74,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 255,
         "id": "GOSI-2012-006",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -82,6 +88,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 255,
         "id": "GOSI-2012-007",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -95,6 +102,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 255,
         "id": "GOSI-2012-008",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -108,6 +116,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 256,
         "id": "GOSI-2012-009",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -121,6 +130,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 256,
         "id": "GOSI-2012-010",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -135,6 +145,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 256,
         "id": "GOSI-2012-011",
 "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항 (원본 역추적 태깅 2026-08)",
         "category": "영업보고서 검증결과 지적사항",
@@ -149,6 +160,7 @@ window.registerData([
         ]
     },
     {
+        "source_page": 256,
         "id": "GOSI-2012-012",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -164,6 +176,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 364,
         "id": "GOSI-2012-013",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -179,6 +192,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 364,
         "id": "GOSI-2012-014",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -198,6 +212,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 364,
         "id": "GOSI-2012-015",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -212,6 +227,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 364,
         "id": "GOSI-2012-016",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -225,6 +241,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 376,
         "id": "GOSI-2012-017",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -239,6 +256,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 382,
         "id": "GOSI-2012-018",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -255,6 +273,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 382,
         "id": "GOSI-2012-019",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -268,6 +287,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 382,
         "id": "GOSI-2012-020",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -282,6 +302,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 60,
         "id": "GOSI-2012-021",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -297,6 +318,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 382,
         "id": "GOSI-2012-022",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -312,6 +334,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 383,
         "id": "GOSI-2012-023",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -326,6 +349,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 57,
         "id": "GOSI-2012-024",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -341,6 +365,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 455,
         "id": "GOSI-2012-025",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -356,6 +381,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 455,
         "id": "GOSI-2012-026",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -370,6 +396,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 455,
         "id": "GOSI-2012-027",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -384,6 +411,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 504,
         "id": "GOSI-2012-028",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -399,6 +427,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 62,
         "id": "GOSI-2012-029",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -413,6 +442,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 517,
         "id": "GOSI-2012-030",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",
@@ -428,6 +458,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2012 검증결과 지적사항"
     },
     {
+        "source_page": 528,
         "id": "GOSI-2012-031",
         "category": "영업보고서 검증결과 지적사항",
         "year": "2012",

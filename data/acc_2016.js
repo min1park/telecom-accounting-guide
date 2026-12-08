@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 222,
         "id": "ACC-2016-001",
         "category": "회계처리 일원화 방안",
         "year": "2016",
@@ -19,6 +20,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2016 회계처리 일원화 방안"
     },
     {
+        "source_page": 222,
         "id": "ACC-2016-002",
         "category": "회계처리 일원화 방안",
         "year": "2016",
@@ -36,6 +38,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2016 회계처리 일원화 방안"
     },
     {
+        "source_page": 223,
         "id": "ACC-2016-003",
         "category": "회계처리 일원화 방안",
         "year": "2016",

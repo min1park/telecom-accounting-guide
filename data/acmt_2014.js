@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 148,
         "id": "ACMT-2014-001",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
@@ -22,6 +23,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 175,
+        "source_page_end": 176,
         "id": "ACMT-2014-003",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
@@ -33,6 +36,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 178,
         "id": "ACMT-2014-004",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
@@ -44,6 +48,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 179,
+        "source_page_end": 180,
         "id": "ACMT-2014-005",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
@@ -55,6 +61,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 181,
+        "source_page_end": 182,
         "id": "ACMT-2014-006",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
@@ -66,6 +74,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 183,
         "id": "ACMT-2014-007",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
@@ -89,6 +98,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 186,
+        "source_page_end": 187,
         "id": "ACMT-2014-009",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
@@ -100,6 +111,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 190,
+        "source_page_end": 192,
         "id": "ACMT-2014-010",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",
@@ -111,6 +124,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2014 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 227,
         "id": "ACMT-2014-010",
         "category": "회계전문위원회 회의 결과",
         "year": "2014",

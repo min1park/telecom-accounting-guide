@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 1,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -11,6 +12,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 1,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -22,6 +24,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 2,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -33,6 +36,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 3,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -44,6 +48,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 3,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -55,6 +60,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 3,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -66,6 +72,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 3,
+        "source_page_end": 4,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -77,6 +85,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 4,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -88,6 +97,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 4,
+        "source_page_end": 5,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -99,6 +110,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 5,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -110,6 +122,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 5,
+        "source_page_end": 6,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -121,6 +135,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 6,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -132,6 +147,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 6,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -143,6 +159,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 6,
+        "source_page_end": 7,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -155,6 +173,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 7,
+        "source_page_end": 8,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -166,6 +186,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 8,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -177,6 +198,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 8,
+        "source_page_end": 9,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -188,6 +211,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 9,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -199,6 +223,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 9,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -210,6 +235,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 10,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -221,6 +247,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 10,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -232,6 +259,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 10,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -243,6 +271,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 10,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -254,6 +283,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 11,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -265,6 +295,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 11,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -276,6 +307,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 11,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -287,6 +319,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 11,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -298,6 +331,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 11,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -309,6 +343,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 11,
+        "source_page_end": 12,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -320,6 +356,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 12,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -331,6 +368,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 12,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -342,6 +380,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 13,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -353,6 +392,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 13,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -364,6 +404,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 13,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -375,6 +416,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 13,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -386,6 +428,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 13,
+        "source_page_end": 14,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -397,6 +441,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 14,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -408,6 +453,8 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 14,
+        "source_page_end": 15,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -419,6 +466,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 15,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -430,6 +478,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 15,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -441,6 +490,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 15,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -452,6 +502,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 15,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -463,6 +514,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 16,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -474,6 +526,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 16,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",
@@ -485,6 +538,7 @@ window.registerData([
         "source_pdf": "[고시]전기통신사업 회계분리기준(과학기술정보통신부고시)(제2025-23호).pdf"
     },
     {
+        "source_page": 16,
         "id": "",
         "category": "회계분리기준 고시(조문)",
         "year": "2025",

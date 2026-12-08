@@ -19,6 +19,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 회계전문위원회 회의 결과 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 216,
+        "source_page_end": 217,
         "id": "ACMT-2023-01-2",
         "category": "회계전문위원회 회의 결과",
         "year": "2023",
@@ -38,6 +40,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 541,
         "id": "ACMT-2023-002",
         "category": "회계전문위원회 회의 결과",
         "year": "2023",
@@ -49,6 +52,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 324,
         "id": "ACMT-2023-003",
         "category": "회계전문위원회 회의 결과",
         "year": "2023",
@@ -60,6 +64,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 251,
         "id": "ACMT-2023-004",
         "category": "회계전문위원회 회의 결과",
         "year": "2023",
@@ -71,6 +76,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 598,
+        "source_page_end": 599,
         "id": "ACMT-2023-005",
         "category": "회계전문위원회 회의 결과",
         "year": "2023",
@@ -82,6 +89,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 441,
         "id": "ACMT-2023-006",
         "category": "회계전문위원회 회의 결과",
         "year": "2023",

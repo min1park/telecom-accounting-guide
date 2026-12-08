@@ -1,5 +1,7 @@
 window.registerData([
     {
+        "source_page": 198,
+        "source_page_end": 199,
         "id": "ACMT-2015-001",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -11,6 +13,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2021.05_영업보고서_작성_참고자료.pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 153,
+        "source_page_end": 154,
         "id": "ACMT-2015-002",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -22,6 +26,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 249,
+        "source_page_end": 250,
         "id": "ACMT-2015-003",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -33,6 +39,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 205,
+        "source_page_end": 206,
         "id": "ACMT-2015-004",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -44,6 +52,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2021.05_영업보고서_작성_참고자료.pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 159,
+        "source_page_end": 160,
         "id": "ACMT-2015-005",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -55,6 +65,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 162,
         "id": "ACMT-2015-006",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -66,6 +77,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 163,
+        "source_page_end": 164,
         "id": "ACMT-2015-007",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -77,6 +90,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 303,
         "id": "ACMT-2015-008",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -88,6 +102,8 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 166,
+        "source_page_end": 167,
         "id": "ACMT-2015-009",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",
@@ -99,6 +115,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2017.12_영업보고서_작성_참고자료.pdf 수록 — FY2015 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 167,
+        "source_page_end": 170,
         "id": "ACMT-2015-010",
         "category": "회계전문위원회 회의 결과",
         "year": "2015",

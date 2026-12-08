@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 143,
         "id": "QNA-2011-001",
         "category": "질의 회신",
         "year": "2011",
@@ -16,6 +17,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 580,
         "id": "QNA-2011-002",
         "category": "질의 회신",
         "year": "2011",
@@ -51,6 +53,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신"
     },
     {
+        "source_page": 239,
         "id": "QNA-2011-004",
         "category": "질의 회신",
         "year": "2011",
@@ -68,6 +71,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신"
     },
     {
+        "source_page": 607,
         "id": "QNA-2011-005",
         "category": "질의 회신",
         "year": "2011",
@@ -85,6 +89,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신"
     },
     {
+        "source_page": 371,
         "id": "QNA-2011-006",
         "category": "질의 회신",
         "year": "2011",
@@ -104,6 +109,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 403,
         "id": "QNA-2011-007",
         "category": "질의 회신",
         "year": "2011",
@@ -138,6 +144,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신"
     },
     {
+        "source_page": 404,
         "id": "QNA-2011-009",
         "category": "질의 회신",
         "year": "2011",
@@ -154,6 +161,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신"
     },
     {
+        "source_page": 592,
         "id": "QNA-2011-010",
         "category": "질의 회신",
         "year": "2011",
@@ -170,6 +178,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신"
     },
     {
+        "source_page": 489,
         "id": "QNA-2011-011",
         "category": "질의 회신",
         "year": "2011",
@@ -186,6 +195,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신"
     },
     {
+        "source_page": 591,
         "id": "QNA-2011-012",
         "category": "질의 회신",
         "year": "2011",
@@ -202,6 +212,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2011 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 592,
         "id": "QNA-2011-013",
         "category": "질의 회신",
         "year": "2011",
@@ -237,6 +248,8 @@ window.registerData([
         "source_pdf": "원본 미확인 — 프로젝트 외 원본 추정 (FY2011 질의회신)"
     },
     {
+        "source_page": 590,
+        "source_page_end": 591,
         "id": "QNA-2011-015",
         "category": "질의 회신",
         "year": "2011",

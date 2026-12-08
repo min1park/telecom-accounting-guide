@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 61,
         "id": "QNA-2019-001",
         "category": "질의 회신",
         "year": "2019",
@@ -19,6 +20,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 61,
         "id": "QNA-2019-002",
         "category": "질의 회신",
         "year": "2019",
@@ -38,6 +40,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 108,
         "id": "QNA-2019-003",
         "category": "질의 회신",
         "year": "2019",
@@ -57,6 +60,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 62,
         "id": "QNA-2019-004",
         "category": "질의 회신",
         "year": "2019",
@@ -77,6 +81,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 109,
         "id": "QNA-2019-005",
         "category": "질의 회신",
         "year": "2019",
@@ -96,6 +101,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 110,
         "id": "QNA-2019-006",
         "category": "질의 회신",
         "year": "2019",
@@ -115,6 +121,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 64,
+        "source_page_end": 65,
         "id": "QNA-2019-007",
         "category": "질의 회신",
         "year": "2019",
@@ -135,6 +143,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 111,
         "id": "QNA-2019-008",
         "category": "질의 회신",
         "year": "2019",
@@ -155,6 +164,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 66,
         "id": "QNA-2019-009",
         "category": "질의 회신",
         "year": "2019",
@@ -176,6 +186,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2019 질의회신"
     },
     {
+        "source_page": 69,
         "id": "QNA-2019-010",
         "category": "질의 회신",
         "year": "2019",

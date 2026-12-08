@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 220,
         "id": "ACC-2020-001",
         "category": "회계처리 일원화 방안",
         "year": "2020",
@@ -16,6 +17,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 회계처리 일원화 방안"
     },
     {
+        "source_page": 220,
         "id": "ACC-2020-002",
         "category": "회계처리 일원화 방안",
         "year": "2020",
@@ -33,6 +35,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 회계처리 일원화 방안"
     },
     {
+        "source_page": 221,
         "id": "ACC-2020-003",
         "category": "회계처리 일원화 방안",
         "year": "2020",
@@ -50,6 +53,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 회계처리 일원화 방안"
     },
     {
+        "source_page": 221,
         "id": "ACC-2020-004",
         "category": "회계처리 일원화 방안",
         "year": "2020",
@@ -66,6 +70,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 회계처리 일원화 방안"
     },
     {
+        "source_page": 221,
         "id": "ACC-2020-005",
         "category": "회계처리 일원화 방안",
         "year": "2020",
@@ -82,6 +87,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2020 회계처리 일원화 방안"
     },
     {
+        "source_page": 257,
         "id": "ACC-2020-006",
         "category": "회계처리 일원화 방안",
         "year": "2020",

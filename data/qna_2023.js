@@ -1,5 +1,7 @@
 window.registerData([
     {
+        "source_page": 151,
+        "source_page_end": 152,
         "id": "QNA-2023-001",
         "category": "질의 회신",
         "year": "2023",
@@ -16,6 +18,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신"
     },
     {
+        "source_page": 152,
         "id": "QNA-2023-002",
         "category": "질의 회신",
         "year": "2023",
@@ -32,6 +35,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신"
     },
     {
+        "source_page": 153,
         "id": "QNA-2023-003",
         "category": "질의 회신",
         "year": "2023",
@@ -48,6 +52,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신"
     },
     {
+        "source_page": 196,
         "id": "QNA-2023-004",
         "category": "질의 회신",
         "year": "2023",
@@ -64,6 +69,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신"
     },
     {
+        "source_page": 196,
         "id": "QNA-2023-005",
         "category": "질의 회신",
         "year": "2023",
@@ -80,6 +86,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 197,
         "id": "QNA-2023-006",
         "category": "질의 회신",
         "year": "2023",
@@ -112,6 +119,7 @@ window.registerData([
         "source_pdf": "원본 미확인 — 프로젝트 외 원본 추정 (FY2023 질의회신)"
     },
     {
+        "source_page": 287,
         "id": "QNA-2023-008",
         "category": "질의 회신",
         "year": "2023",
@@ -128,6 +136,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신"
     },
     {
+        "source_page": 475,
         "id": "QNA-2023-009",
         "category": "질의 회신",
         "year": "2023",
@@ -144,6 +153,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신"
     },
     {
+        "source_page": 565,
         "id": "QNA-2023-010",
         "category": "질의 회신",
         "year": "2023",
@@ -160,6 +170,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신"
     },
     {
+        "source_page": 577,
         "id": "QNA-2023-012",
         "category": "질의 회신",
         "year": "2023",
@@ -174,6 +185,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2023 질의회신"
     },
     {
+        "source_page": 594,
         "id": "QNA-2023-013",
         "category": "질의 회신",
         "year": "2023",

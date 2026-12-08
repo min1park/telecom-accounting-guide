@@ -1,5 +1,7 @@
 window.registerData([
     {
+        "source_page": 140,
+        "source_page_end": 141,
         "id": "ACMT-2018-001",
         "category": "회계전문위원회 회의 결과",
         "year": "2018",
@@ -11,6 +13,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2018 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 141,
+        "source_page_end": 142,
         "id": "ACMT-2018-002",
         "category": "회계전문위원회 회의 결과",
         "year": "2018",
@@ -22,6 +26,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2018 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 143,
         "id": "ACMT-2018-003",
         "category": "회계전문위원회 회의 결과",
         "year": "2018",
@@ -44,6 +49,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2020.04_영업보고서_작성_참고자료.pdf 수록 — FY2018 회계전문위원회 회의 결과"
     },
     {
+        "source_page": 96,
         "id": "ACMT-2018-005",
         "category": "회계전문위원회 회의 결과",
         "year": "2018",

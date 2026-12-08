@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 55,
         "id": "QNA-2021-001",
         "category": "질의 회신",
         "year": "2021",
@@ -19,6 +20,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 55,
         "id": "QNA-2021-002",
         "category": "질의 회신",
         "year": "2021",
@@ -38,6 +40,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 518,
         "id": "QNA-2021-003",
         "category": "질의 회신",
         "year": "2021",
@@ -57,6 +60,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 56,
         "id": "QNA-2021-004",
         "category": "질의 회신",
         "year": "2021",
@@ -76,6 +80,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 468,
         "id": "QNA-2021-005",
         "category": "질의 회신",
         "year": "2021",
@@ -96,6 +101,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 57,
         "id": "QNA-2021-006",
         "category": "질의 회신",
         "year": "2021",
@@ -115,6 +121,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 531,
         "id": "QNA-2021-007",
         "category": "질의 회신",
         "year": "2021",
@@ -134,6 +141,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 58,
         "id": "QNA-2021-008",
         "category": "질의 회신",
         "year": "2021",
@@ -152,6 +160,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 412,
         "id": "QNA-2021-009",
         "category": "질의 회신",
         "year": "2021",
@@ -171,6 +180,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 470,
         "id": "QNA-2021-010",
         "category": "질의 회신",
         "year": "2021",
@@ -192,6 +202,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 488,
         "id": "QNA-2021-011",
         "category": "질의 회신",
         "year": "2021",
@@ -212,6 +223,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 283,
         "id": "QNA-2021-012",
         "category": "질의 회신",
         "year": "2021",
@@ -232,6 +244,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 281,
         "id": "QNA-2021-013",
         "category": "질의 회신",
         "year": "2021",
@@ -252,6 +265,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 61,
         "id": "QNA-2021-014",
         "category": "질의 회신",
         "year": "2021",
@@ -270,6 +284,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 413,
         "id": "QNA-2021-015",
         "category": "질의 회신",
         "year": "2021",
@@ -291,6 +306,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 62,
         "id": "QNA-2021-016",
         "category": "질의 회신",
         "year": "2021",
@@ -310,6 +326,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 469,
         "id": "QNA-2021-017",
         "category": "질의 회신",
         "year": "2021",
@@ -349,6 +366,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 282,
         "id": "QNA-2021-019",
         "category": "질의 회신",
         "year": "2021",
@@ -369,6 +387,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 188,
         "id": "QNA-2021-020",
         "category": "질의 회신",
         "year": "2021",
@@ -389,6 +408,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 71,
         "id": "QNA-2021-021",
         "category": "질의 회신",
         "year": "2021",
@@ -400,6 +420,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 71,
         "id": "QNA-2021-022",
         "category": "질의 회신",
         "year": "2021",
@@ -414,6 +435,8 @@ window.registerData([
         "source_pdf": "[가이드라인]2022.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 350,
+        "source_page_end": 351,
         "id": "QNA-2021-023",
         "category": "질의 회신",
         "year": "2021",
@@ -427,6 +450,7 @@ window.registerData([
         "source_pdf": "[해설서]2026_회계분리기준_해설서(2026.4.).pdf 수록 — FY2021 질의회신"
     },
     {
+        "source_page": 56,
         "id": "QNA-2021-026",
         "category": "질의 회신",
         "year": "2021",

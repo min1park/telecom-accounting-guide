@@ -33,6 +33,7 @@ window.registerData([
         "related_tags": []
     },
     {
+        "source_page": 273,
         "id": "ACC-2017-004",
 "source_pdf": "[가이드라인]2023.04_영업보고서_참고자료.pdf 수록 — FY2017 회계처리 일원화 방안 (원본 역추적 태깅 2026-08)",
         "category": "회계처리 일원화 방안",

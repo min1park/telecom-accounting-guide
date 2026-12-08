@@ -1,5 +1,6 @@
 window.registerData([
     {
+        "source_page": 225,
         "id": "ACC-2021-001",
         "category": "회계처리 일원화 방안",
         "year": "2021",
@@ -11,6 +12,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 회계처리 일원화 방안 (부분 대조 — 일부 문구 상이)"
     },
     {
+        "source_page": 226,
         "id": "ACC-2021-002",
         "category": "회계처리 일원화 방안",
         "year": "2021",
@@ -29,6 +31,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 회계처리 일원화 방안"
     },
     {
+        "source_page": 228,
         "id": "ACC-2021-004",
         "category": "회계처리 일원화 방안",
         "year": "2021",
@@ -40,6 +43,7 @@ window.registerData([
         "source_pdf": "[가이드라인]2023.04_영업보고서_작성_참고자료.pdf 수록 — FY2021 회계처리 일원화 방안"
     },
     {
+        "source_page": 348,
         "id": "ACC-2021-006",
         "category": "회계처리 일원화 방안",
         "year": "2021",

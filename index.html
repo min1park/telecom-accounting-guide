@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
     <title>영업보고서 참고자료 검색 시스템</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -675,6 +676,11 @@
             font-weight: 500;
         }
 
+        .detail-item .source .src-page {
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
         /* Search highlight */
         .search-results .detail-item mark {
             background: var(--highlight);
@@ -1119,8 +1125,12 @@
                 ? `<div class="tags">${tags.map(t => `<span>${highlight(t, keyword)}</span>`).join('')}</div>`
                 : '';
             const sourceLabel = getSourceLabel(item);
+            // source_page: 원본 PDF의 물리 쪽 번호(표지 포함). 본문 대조 상 신뢰도 매칭만 주입됨.
+            const pageLabel = item.source_page
+                ? ` <span class="src-page" title="원본 PDF 파일의 쪽 번호(표지 포함)">· PDF p.${item.source_page}${item.source_page_end && item.source_page_end !== item.source_page ? '~' + item.source_page_end : ''}</span>`
+                : '';
             const sourceHtml = sourceLabel
-                ? `<div class="source"><span class="src-label">출처:</span> ${sourceLabel}</div>`
+                ? `<div class="source"><span class="src-label">출처:</span> ${sourceLabel}${pageLabel}</div>`
                 : '';
             // 원본 PDF에서 추출한 그림 (entry의 images 필드) — 클릭 시 원본 크기
             const figs = Array.isArray(item.images) ? item.images : [];
