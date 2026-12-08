@@ -712,6 +712,17 @@
             .content-header { padding: 16px 20px; }
             .content-body { padding: 16px 20px 32px; }
         }
+        /* 검색 결과 필터·업데이트 날짜 (2026-12) */
+        .search-filterbar {
+            display: flex; gap: 8px; margin: 0 0 14px 0;
+        }
+        .search-filterbar select {
+            padding: 6px 10px; border: 1px solid var(--border, #d1d5db); border-radius: 8px;
+            background: #fff; font-size: 0.85rem; color: #374151; max-width: 58%;
+        }
+        .last-updated {
+            margin-top: 8px; font-size: 0.72rem; color: #94a3b8; text-align: center;
+        }
     </style>
 </head>
 <body>
@@ -725,7 +736,8 @@
                 <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
                 <input type="text" id="search-box" placeholder="키워드로 검색 (2글자 이상)">
             </div>
-            <button id="qa-open" class="qa-open-btn">&#129302; AI에게 질문 (로컬 Ollama)</button>
+            <button id="qa-open" class="qa-open-btn" title="Ollama가 설치된 이 PC에서만 작동합니다. 웹 주소로 접속한 다른 PC에서는 사용할 수 없습니다.">&#129302; AI에게 질문 (로컬 전용 &middot; Ollama)</button>
+            <div id="last-updated" class="last-updated"></div>
         </div>
         <ul id="category-list" class="sidebar-nav"></ul>
         <div class="sidebar-footer">
@@ -916,6 +928,43 @@
             contentDisplayEl.innerHTML = html;
         }
 
+        // ── 검색: 단어별 AND 매칭 + 동의어 확장 (2026-12) ──
+        // 띄어쓰기·단어 순서가 본문과 달라도, 입력한 모든 단어가 들어 있으면 찾는다.
+        // 동의어: 한 그룹의 어느 표현으로 검색해도 서로 찾아진다. 필요하면 줄만 추가.
+        const SEARCH_SYNONYMS = [
+            ['iot', '사물인터넷', 'm2m', '엠투엠'],
+            ['영업보고서', '영보'],
+            ['도매제공', '재판매'],
+            ['mvno', '알뜰폰', '가상이동통신망'],
+            ['iptv', '인터넷멀티미디어방송'],
+            ['lte', '4g'],
+            ['5g', '5세대'],
+            ['3g', 'wcdma'],
+            ['와이파이', 'wifi', 'wi-fi', '무선랜'],
+            ['단말기', '단말장치'],
+            ['전용회선', '전용선'],
+            ['초고속인터넷', '초고속 인터넷'],
+            ['보편적역무', '보편적 역무'],
+            ['상호접속', '접속료']
+        ];
+        function expandToken(tok) {
+            const variants = [tok];
+            for (const group of SEARCH_SYNONYMS) {
+                if (group.includes(tok)) group.forEach(s => { if (!variants.includes(s)) variants.push(s); });
+            }
+            return variants;
+        }
+        function queryTokens(keyword) {
+            return keyword.toLowerCase().split(/[\s,·]+/).filter(Boolean).map(expandToken);
+        }
+        function itemHaystack(item) {
+            const contentString = (typeof item.content === 'object' && item.content !== null)
+                ? Object.values(item.content).join(' ')
+                : String(item.content || '');
+            return [item.id, item.title, contentString, String(item.related_tags || '')]
+                .join(' ').toLowerCase();
+        }
+
         function handleSearch(event) {
             const keyword = event.target.value.trim().toLowerCase();
             if (keyword.length < 2) {
@@ -931,21 +980,23 @@
                 }
                 return;
             }
+            const tokens = queryTokens(keyword);
             const results = fullTableData.filter(item => {
-                const contentString = (typeof item.content === 'object' && item.content !== null)
-                    ? Object.values(item.content).join(' ')
-                    : String(item.content || '');
-                return (item.title && item.title.toLowerCase().includes(keyword)) ||
-                       contentString.toLowerCase().includes(keyword) ||
-                       (item.related_tags && String(item.related_tags).toLowerCase().includes(keyword));
+                const hay = itemHaystack(item);
+                return tokens.every(variants => variants.some(v => hay.includes(v)));
             });
             renderSearchResults(results, keyword);
         }
 
+        // 검색 결과 내 자료 종류·연도 필터 (2026-12)
+        let _searchResults = [];
+        let _searchKeyword = '';
         function renderSearchResults(results, keyword) {
-            contentTitleEl.innerHTML = `"${keyword}" 검색 결과 <span class="result-count">${results.length}건</span>`;
+            _searchResults = results;
+            _searchKeyword = keyword;
             contentSubtitleEl.textContent = '';
             if (results.length === 0) {
+                contentTitleEl.innerHTML = `"${keyword}" 검색 결과 <span class="result-count">0건</span>`;
                 contentDisplayEl.innerHTML = `
                     <div class="empty-state">
                         <div class="empty-icon">&#128533;</div>
@@ -954,16 +1005,49 @@
                     </div>`;
                 return;
             }
+            const catCount = {}, yearCount = {};
+            results.forEach(it => {
+                const c = it.category || '기타';
+                const y = it.year ? String(it.year) : '';
+                catCount[c] = (catCount[c] || 0) + 1;
+                if (y) yearCount[y] = (yearCount[y] || 0) + 1;
+            });
+            const catOpts = Object.keys(catCount)
+                .map(c => `<option value="${c}">${c} (${catCount[c]})</option>`).join('');
+            const yearOpts = Object.keys(yearCount).sort().reverse()
+                .map(y => `<option value="${y}">${y} (${yearCount[y]})</option>`).join('');
+            contentDisplayEl.innerHTML = `
+                <div class="search-filterbar">
+                    <select id="sf-cat" onchange="applySearchFilter()"><option value="">전체 종류</option>${catOpts}</select>
+                    <select id="sf-year" onchange="applySearchFilter()"><option value="">전체 연도</option>${yearOpts}</select>
+                </div>
+                <div id="search-list"></div>`;
+            applySearchFilter();
+        }
+        function applySearchFilter() {
+            const cat = (document.getElementById('sf-cat') || {}).value || '';
+            const yr = (document.getElementById('sf-year') || {}).value || '';
+            const subset = _searchResults.filter(it =>
+                (!cat || (it.category || '기타') === cat) && (!yr || String(it.year) === yr));
+            const totalNote = subset.length !== _searchResults.length ? ` / 전체 ${_searchResults.length}건` : '';
+            contentTitleEl.innerHTML = `"${_searchKeyword}" 검색 결과 <span class="result-count">${subset.length}건${totalNote}</span>`;
             let html = '<div class="details-list search-results">';
-            results.forEach(item => { html += createDetailItemHtml(item, keyword); });
+            subset.forEach(item => { html += createDetailItemHtml(item, _searchKeyword); });
             html += '</div>';
-            contentDisplayEl.innerHTML = html;
+            document.getElementById('search-list').innerHTML = html;
         }
 
         function highlight(text, keyword) {
             if (!text || !keyword) return text;
             try {
-                const regex = new RegExp(`(${keyword.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&')})`, 'gi');
+                const terms = [];
+                keyword.toLowerCase().split(/[\s,·]+/).filter(Boolean).forEach(tok => {
+                    expandToken(tok).forEach(v => { if (!terms.includes(v)) terms.push(v); });
+                });
+                if (!terms.length) return text;
+                terms.sort((a, b) => b.length - a.length);
+                const pattern = terms.map(t => t.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&')).join('|');
+                const regex = new RegExp(`(${pattern})`, 'gi');
                 return text.replace(regex, '<mark>$1</mark>');
             } catch (e) { return text; }
         }
@@ -1124,6 +1208,19 @@
             }
             return '';
         }
+
+        // 마지막 데이터 업데이트 날짜 — GitHub 최신 커밋 날짜를 표시 (실패 시 조용히 생략)
+        (function showLastUpdated() {
+            const el = document.getElementById('last-updated');
+            if (!el) return;
+            fetch('https://api.github.com/repos/min1park/telecom-accounting-guide/commits?per_page=1')
+                .then(r => r.ok ? r.json() : null)
+                .then(j => {
+                    const d = j && j[0] && j[0].commit && j[0].commit.committer && j[0].commit.committer.date;
+                    if (d) el.textContent = '데이터 업데이트: ' + d.slice(0, 10);
+                })
+                .catch(() => {});
+        })();
 
         // ═══ AI 질의 (로컬 Ollama + 전체 본문 검색) ═══
         // 판정 지식은 indexer/ollama_tag.py SYSTEM_KNOWLEDGE와 동일 취지 (갱신 시 함께 수정)
